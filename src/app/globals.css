@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #030712;
+  color: #f9fafb;
+}
+
+.prose-invert h2 {
+  color: #e5e7eb;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid #374151;
+  padding-bottom: 0.25rem;
+}
+
+.prose-invert h3 {
+  color: #d1d5db;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.prose-invert p {
+  color: #9ca3af;
+  line-height: 1.6;
+}
+
+.prose-invert ul, .prose-invert ol {
+  color: #9ca3af;
+}
+
+.prose-invert strong {
+  color: #e5e7eb;
+}
+
+.prose-invert blockquote {
+  border-left: 3px solid #7B42BC;
+  padding-left: 1rem;
+  color: #9ca3af;
+}
